@@ -1,4 +1,72 @@
 
-void main() {
 
+void main() {
+    MyHashMap<String, String> mhm = new MyHashMap<>();
+    mhm.put("dgg","eretrh");
+    mhm.put("dgg1","eretrh");
+    mhm.put("dgg2","fjtyfj");
+    mhm.put("dgg3","osigj");
+    mhm.put("dgg4","fgdh");
+    mhm.put("dgg5","yuyjuh");
+    mhm.put("dgg6","epokthkop");
+    mhm.put("dgg7","pokhh");
+    System.out.println(Arrays.toString(mhm.arr));
+    mhm.put("dgg8","ptohk");
+    mhm.put("dgg9","efghjfrh");
+    mhm.put("dgg10","jghjh");
+    mhm.put("dgg11","htyfjbj");
+    System.out.println(Arrays.toString(mhm.arr));
+    mhm.put("dgg12","eoikukh");
+    mhm.put("dgg13","utktrh");
+
+    System.out.println(Arrays.toString(mhm.arr));
+    mhm.put("dgg14","eretrh");
+    mhm.put("dgg15","fjtyfj");
+    mhm.put("dgg16","osigj");
+    mhm.put("dgg17","fgdh");
+    mhm.put("dgg18","yuyjuh");
+    mhm.put("dgg19","epokthkop");
+    mhm.put("dgg20","pokhh");
+    System.out.println(Arrays.toString(mhm.arr));
+    mhm.put("dgg21","eretrh");
+    mhm.put("dgg22","fjtyfj");
+    mhm.put("dgg23","osigj");
+    mhm.put("dgg24","fgdh");
+    mhm.put("dgg25","yuyjuh");
+    System.out.println(Arrays.toString(mhm.arr));
+    mhm.put("dgg26","epokthkop");
+    mhm.put("dgg27","pokhh");
+    System.out.println(Arrays.toString(mhm.arr));
+    System.out.println(mhm.get("dgg15"));
+
+    mhm.remove("dgg");
+    mhm.remove("dgg1");
+    mhm.remove("dgg2");
+    mhm.remove("dgg3");
+    mhm.remove("dgg4");
+    mhm.remove("dgg5");
+    mhm.remove("dgg6");
+    mhm.remove("dgg7");
+    mhm.remove("dgg8");
+    mhm.remove("dgg9");
+    mhm.remove("dgg10");
+    mhm.remove("dgg11");
+    mhm.remove("dgg12");
+    mhm.remove("dgg13");
+    mhm.remove("dgg14");
+    mhm.remove("dgg15");
+    mhm.remove("dgg16");
+    mhm.remove("dgg17");
+    mhm.remove("dgg18");
+    mhm.remove("dgg19");
+    mhm.remove("dgg20");
+    mhm.remove("dgg21");
+    mhm.remove("dgg22");
+    mhm.remove("dgg23");
+    mhm.remove("dgg24");
+    mhm.remove("dgg25");
+    mhm.remove("dgg26");
+    mhm.remove("dgg27");
+    System.out.println(Arrays.toString(mhm.arr));
+    System.out.println(mhm.get("dgg1"));
 }
